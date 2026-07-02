@@ -1,0 +1,13 @@
+/vendor
+/node_modules
+.env
+.env.*
+!.env.example
+!.env.vercel.example
+/storage/logs/*
+/storage/framework/views/*
+/storage/framework/cache/data/*
+/database/*.sqlite
+/database/*.sqlite-*
+/.phpunit.cache
+/.phpunit.result.cache
